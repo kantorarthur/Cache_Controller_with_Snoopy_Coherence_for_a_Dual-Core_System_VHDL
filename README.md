@@ -10,6 +10,11 @@ Each core has its own N-way set-associative, write-back cache. When a core misse
 
 https://github.com/user-attachments/assets/cee56131-d352-4186-a9a2-8f51c08548ad
 
+
+## Demo - Running the predefined VHDL simulation and visualising it in the C++ GUI
+
+https://github.com/user-attachments/assets/bffaf789-bc0e-498f-8fb3-650cb0ec1e53
+
 ## Tech stack
 
 | Part | Technology |
@@ -53,10 +58,6 @@ https://github.com/user-attachments/assets/cee56131-d352-4186-a9a2-8f51c08548ad
 | 9. Bibliography | [39](docs/pdf/page-39.md) |
 
 </details>
-
-## Demo -- Running the predefined VHDL simulation and visualising it in the C++ GUI
-
-https://github.com/user-attachments/assets/bffaf789-bc0e-498f-8fb3-650cb0ec1e53
 
 ## Context
 
